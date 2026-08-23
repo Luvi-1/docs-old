@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_tscircuit_docs=self.webpackChunk_tscircuit_docs||[]).push([[4583],{6107:(c,e,t)=>{t.r(e),t.d(e,{default:()=>s});var u=t(6540);function s(){return(0,u.useEffect)((()=>{"undefined"!=typeof window&&window.location.replace("/docs/quickstart")}),[]),null}}}]);

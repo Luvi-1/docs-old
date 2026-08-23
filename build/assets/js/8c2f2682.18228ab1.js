@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_tscircuit_docs=self.webpackChunk_tscircuit_docs||[]).push([[9998],{4759:t=>{t.exports=JSON.parse('{"categoryGeneratedIndex":{"title":"Get Started","slug":"/category/get-started-1","permalink":"/docs/category/get-started-1","sidebar":"apiSidebar","navigation":{"next":{"title":"Quickstart","permalink":"/docs/quickstart"}}}}')}}]);
